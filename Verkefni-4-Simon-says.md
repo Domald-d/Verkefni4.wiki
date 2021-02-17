@@ -5,3 +5,5 @@ MyndAfLóðningu.jpg er mynd af Simonsays Lóðuðu á veroboard og sýnt hverni
 SamsettBrauðbretti.mp4 er myndband sem sýnir virkni af samsettu brauðbretti með víra og arduino simon says kóðanum
 
 SamsettLóðningVirki.mp4 er myndband sem sýnir virkni af samsetningu af lóðuðum tengingum á vero boardi með arduino simon says kóðanum
+
+MyndafSamsettuBrauðbretti.jpg er mynd sem sýnir tengingar við arduino borð og ljósadíóður kveiktar og virkni takka
