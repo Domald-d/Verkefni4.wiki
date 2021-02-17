@@ -1,1 +1,1 @@
-Welcome to the Verkefni5 wiki!
+SimonSays.svg er kassi sem er utan um simon says verkefnið og er gert með tabbedboxmaker extension
