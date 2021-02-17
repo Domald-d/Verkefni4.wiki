@@ -1,1 +1,2 @@
-SimonSays.svg er kassi sem er utan um simon says verkefnið og er gert með tabbedboxmaker extension
+SimonSays.svg er kassi sem  inniheldur simon says verkefnið og er gert með tabbedboxmaker extension
+
